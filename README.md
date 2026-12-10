@@ -659,6 +659,7 @@ Consistency builds skill. Understanding builds mastery.
 | [0438-find-all-anagrams-in-a-string](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2390-removing-stars-from-a-string](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2390-removing-stars-from-a-string) |
@@ -734,6 +735,7 @@ Consistency builds skill. Understanding builds mastery.
 | [0435-non-overlapping-intervals](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0860-lemonade-change) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2439-minimize-maximum-of-array](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2439-minimize-maximum-of-array) |
 | [2560-house-robber-iv](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2560-house-robber-iv) |
