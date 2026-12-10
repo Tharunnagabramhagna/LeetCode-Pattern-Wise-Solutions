@@ -661,6 +661,7 @@ Consistency builds skill. Understanding builds mastery.
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2224-minimum-number-of-operations-to-convert-time](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2390-removing-stars-from-a-string](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
@@ -737,6 +738,7 @@ Consistency builds skill. Understanding builds mastery.
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
+| [2224-minimum-number-of-operations-to-convert-time](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2439-minimize-maximum-of-array](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2439-minimize-maximum-of-array) |
 | [2560-house-robber-iv](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2560-house-robber-iv) |
 ## Sorting
