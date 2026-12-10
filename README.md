@@ -536,8 +536,13 @@ Consistency builds skill. Understanding builds mastery.
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0238-product-of-array-except-self](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0238-product-of-array-except-self) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
