@@ -639,6 +639,7 @@ Consistency builds skill. Understanding builds mastery.
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1004-max-consecutive-ones-iii](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -652,4 +653,8 @@ Consistency builds skill. Understanding builds mastery.
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
