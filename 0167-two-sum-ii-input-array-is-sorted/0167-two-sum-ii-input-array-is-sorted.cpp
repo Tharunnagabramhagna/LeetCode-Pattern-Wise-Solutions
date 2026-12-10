@@ -1,18 +1,23 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& numbers, int target) {
-        int st = 0,end = numbers.size() - 1;
-        while(st <= end)
-        {
-            int answer = numbers[st] + numbers[end];
-            if(answer == target)
-            {
-                return {st+1,end+1};
-            } else if (answer < target)
-                st++; // right searching
+        // Edge Case (optional)
+        if(numbers.size() == 0)
+            return {};
+        
+        // Approach => Similar tp Binary Search
+
+        int i = 0, j = numbers.size() - 1; // opp pointers
+
+        while(i < j) {
+            if(numbers[i] + numbers[j] > target) // E.g.1. 2 + 15 > 9
+                j--;
+            else if(numbers[i] + numbers[j] < target) // E.g. 2 + 5 < 9 (dummy)
+                i++;
             else
-                end--; // left searching
+                return {i+1,j+1}; // E.g. 2 + 7 == 9
         }
-        return {};
+
+        return {}; // return empty vector
     }
 };
