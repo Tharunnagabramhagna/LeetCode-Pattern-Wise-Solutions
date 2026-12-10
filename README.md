@@ -585,4 +585,13 @@ Consistency builds skill. Understanding builds mastery.
 | [0424-longest-repeating-character-replacement](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2390-removing-stars-from-a-string](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2390-removing-stars-from-a-string) |
+## Stack
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2390-removing-stars-from-a-string) |
+## Simulation
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
