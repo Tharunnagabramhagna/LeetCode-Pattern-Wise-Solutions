@@ -567,6 +567,7 @@ Consistency builds skill. Understanding builds mastery.
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1991-find-the-middle-index-in-array](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
+| [2187-minimum-time-to-complete-trips](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2187-minimum-time-to-complete-trips) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2799-count-complete-subarrays-in-an-array) |
 ## Dynamic Programming
 |  |
@@ -670,6 +671,7 @@ Consistency builds skill. Understanding builds mastery.
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
+| [2187-minimum-time-to-complete-trips](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2187-minimum-time-to-complete-trips) |
 ## Math
 |  |
 | ------- |
