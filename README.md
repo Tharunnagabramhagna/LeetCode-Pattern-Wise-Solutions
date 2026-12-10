@@ -545,6 +545,7 @@ Consistency builds skill. Understanding builds mastery.
 | [0238-product-of-array-except-self](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0485-max-consecutive-ones](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -585,6 +586,7 @@ Consistency builds skill. Understanding builds mastery.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0410-split-array-largest-sum](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2439-minimize-maximum-of-array](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2439-minimize-maximum-of-array) |
 | [2560-house-robber-iv](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2560-house-robber-iv) |
@@ -721,6 +723,7 @@ Consistency builds skill. Understanding builds mastery.
 | [0134-gas-station](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0135-candy) |
 | [0410-split-array-largest-sum](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0860-lemonade-change) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2439-minimize-maximum-of-array](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2439-minimize-maximum-of-array) |
@@ -728,6 +731,7 @@ Consistency builds skill. Understanding builds mastery.
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
 <!---LeetCode Topics End-->
