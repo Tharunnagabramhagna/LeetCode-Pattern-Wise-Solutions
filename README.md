@@ -538,6 +538,7 @@ Consistency builds skill. Understanding builds mastery.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0238-product-of-array-except-self](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0303-range-sum-query-immutable) |
+| [0485-max-consecutive-ones](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0724-find-pivot-index) |
