@@ -560,6 +560,7 @@ Consistency builds skill. Understanding builds mastery.
 | [0930-binary-subarrays-with-sum](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -725,6 +726,7 @@ Consistency builds skill. Understanding builds mastery.
 | [0410-split-array-largest-sum](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0860-lemonade-change) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2439-minimize-maximum-of-array](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2439-minimize-maximum-of-array) |
 | [2560-house-robber-iv](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2560-house-robber-iv) |
@@ -732,6 +734,7 @@ Consistency builds skill. Understanding builds mastery.
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0435-non-overlapping-intervals) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
 <!---LeetCode Topics End-->
