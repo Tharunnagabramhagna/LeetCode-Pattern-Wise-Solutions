@@ -267,3 +267,15 @@ Made with dedication by **Satrasala Tharun**
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Tharunnagabramhagna.LeetCode-Pattern-Wise-Solutions)
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0283-move-zeroes) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/0283-move-zeroes) |
+<!---LeetCode Topics End-->
