@@ -565,6 +565,7 @@ Consistency builds skill. Understanding builds mastery.
 | [1552-magnetic-force-between-two-balls](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1732-find-the-highest-altitude](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1991-find-the-middle-index-in-array](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2187-minimum-time-to-complete-trips) |
@@ -669,6 +670,7 @@ Consistency builds skill. Understanding builds mastery.
 | [1539-kth-missing-positive-number](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Tharunnagabramhagna/LeetCode-Pattern-Wise-Solutions/tree/master/2187-minimum-time-to-complete-trips) |
