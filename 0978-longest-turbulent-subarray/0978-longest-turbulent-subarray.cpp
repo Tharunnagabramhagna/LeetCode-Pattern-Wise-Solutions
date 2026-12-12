@@ -1,34 +1,26 @@
 class Solution {
 public:
-    int maxTurbulenceSize(vector<int>& arr) { // T.C = O(n) ; S.C = O(n)
-        // DP Kadane's Algorithm approach
+    int maxTurbulenceSize(vector<int>& arr) {
+        // up --> arr[i] > arr[i-1] case (up = down + 1)
+        // down --> arr[i] < arr[i-1] case (down = up - 1)
+        int maxLen = 1, up = 1, down = 1;
 
-        // step-1 : Initialize the dp vector
-        // up --> dp[i][0] --> arr[i] > arr[i-1]
-        // down --> dp[i][1] --> arr[i] < arr[i-1]
-        int n = arr.size();
-        vector<vector<int>> dp(n, vector<int>(2, 1)); // all values are 1
-        int maxLen = 1;
-
-        // step-2 : Find the maxLen of a turbulent subarray
-        for (int i = 1; i < arr.size(); i++) {
-            // up case
-            // here, dp[i-1][1] --> previous down state
-            if (arr[i] > arr[i - 1]) {
-                dp[i][0] = dp[i - 1][1] + 1; // up = down(prev state) + 1
-                dp[i][1] = 1;                // down = 1
-            } else if (arr[i] < arr[i - 1]) {
-                dp[i][1] = dp[i - 1][0] + 1; // down = up(prev state) + 1
-                dp[i][0] = 1;                // up = 1
-            } else {
-                dp[i][0] = 1;
-                dp[i][1] = 1;
+        for(int i = 1; i < arr.size(); i++) {
+            // tracks the current state of up case
+            if(arr[i] > arr[i-1]) {
+                up = down + 1;
+                down = 1;
+            } else if(arr[i] < arr[i-1]) { // tracks the current state of down case
+                down = up + 1;
+                up = 1;
+            } else { // resets the condition for invalid case
+                up = 1;
+                down = 1;
             }
-
-            maxLen = max({maxLen, dp[i][0], dp[i][1]}); // max(maxLen, up, down)
+            // update the len for every iteration - to find longest turbulent subarray
+            maxLen = max(maxLen, max(up, down));
         }
 
-        // step-3 : Return the Final Result
-        return maxLen;
+        return maxLen; // Final Result
     }
 };
